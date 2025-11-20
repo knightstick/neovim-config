@@ -1,0 +1,19 @@
+# Git Ignore for Neovim config
+
+# lazy.nvim caches
+./lazy/
+
+# mason.nvim installed language servers, formatters, etc.
+./mason/
+./lspinstall/
+
+# Swap files and backup files
+*.swp
+*.bak
+*~
+
+# Session files
+Session.vim
+
+# Other generated files
+.DS_Store
